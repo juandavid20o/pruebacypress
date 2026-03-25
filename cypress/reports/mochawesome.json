@@ -1,0 +1,206 @@
+{
+  "stats": {
+    "suites": 2,
+    "tests": 5,
+    "passes": 4,
+    "pending": 0,
+    "failures": 1,
+    "start": "2026-03-25T07:43:15.095Z",
+    "end": "2026-03-25T07:43:23.632Z",
+    "duration": 8537,
+    "testsRegistered": 5,
+    "passPercent": 80,
+    "pendingPercent": 0,
+    "other": 0,
+    "hasOther": false,
+    "skipped": 0,
+    "hasSkipped": false
+  },
+  "results": [
+    {
+      "uuid": "a07881d6-5bfa-491a-967c-32cb1f3a53af",
+      "title": "",
+      "fullFile": "cypress\\e2e\\spec.cy.js",
+      "file": "cypress\\e2e\\spec.cy.js",
+      "beforeHooks": [],
+      "afterHooks": [],
+      "tests": [],
+      "suites": [
+        {
+          "uuid": "a2498ec5-52ab-40bf-b1d1-07bbd2988782",
+          "title": "EJERCICIOS DE LA GUÍA - PROFESOR CÉSAR MARINO",
+          "fullFile": "",
+          "file": "",
+          "beforeHooks": [],
+          "afterHooks": [],
+          "tests": [
+            {
+              "title": "Ejercicio 1: Validar texto existente (Pass)",
+              "fullTitle": "EJERCICIOS DE LA GUÍA - PROFESOR CÉSAR MARINO Ejercicio 1: Validar texto existente (Pass)",
+              "timedOut": null,
+              "duration": 710,
+              "state": "passed",
+              "speed": "fast",
+              "pass": true,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "cy.visit('https://example.cypress.io');\ncy.contains('Kitchen Sink').should('be.visible');",
+              "err": {},
+              "uuid": "5743896f-858c-4017-8d9a-2fab560dd3e7",
+              "parentUUID": "a2498ec5-52ab-40bf-b1d1-07bbd2988782",
+              "isHook": false,
+              "skipped": false
+            },
+            {
+              "title": "Ejercicio 2: Validar texto incorrecto (Fail para Screenshot)",
+              "fullTitle": "EJERCICIOS DE LA GUÍA - PROFESOR CÉSAR MARINO Ejercicio 2: Validar texto incorrecto (Fail para Screenshot)",
+              "timedOut": null,
+              "duration": 4319,
+              "state": "failed",
+              "speed": null,
+              "pass": false,
+              "fail": true,
+              "pending": false,
+              "context": null,
+              "code": "cy.visit('https://example.cypress.io');\n// Este fallará a propósito para generar la captura de pantalla\ncy.contains('Texto que no existe en la pagina');",
+              "err": {
+                "message": "AssertionError: Timed out retrying after 4000ms: Expected to find content: 'Texto que no existe en la pagina' but never did.",
+                "estack": "AssertionError: Timed out retrying after 4000ms: Expected to find content: 'Texto que no existe en la pagina' but never did.\n    at Context.eval (webpack:///./cypress/e2e/spec.cy.js:12:7)",
+                "diff": null
+              },
+              "uuid": "26c4c077-30eb-4c7b-9622-02e307bd5b5d",
+              "parentUUID": "a2498ec5-52ab-40bf-b1d1-07bbd2988782",
+              "isHook": false,
+              "skipped": false
+            }
+          ],
+          "suites": [],
+          "passes": [
+            "5743896f-858c-4017-8d9a-2fab560dd3e7"
+          ],
+          "failures": [
+            "26c4c077-30eb-4c7b-9622-02e307bd5b5d"
+          ],
+          "pending": [],
+          "skipped": [],
+          "duration": 5029,
+          "root": false,
+          "rootEmpty": false,
+          "_timeout": 2000
+        },
+        {
+          "uuid": "666f2e2c-0ff4-4798-94f6-f5cf1dd66cc3",
+          "title": "MIS PRUEBAS ADICIONALES - INTERACCIÓN AVANZADA",
+          "fullFile": "",
+          "file": "",
+          "beforeHooks": [],
+          "afterHooks": [],
+          "tests": [
+            {
+              "title": "Prueba 3: Navegación a comandos de consulta (Querying)",
+              "fullTitle": "MIS PRUEBAS ADICIONALES - INTERACCIÓN AVANZADA Prueba 3: Navegación a comandos de consulta (Querying)",
+              "timedOut": null,
+              "duration": 701,
+              "state": "passed",
+              "speed": "fast",
+              "pass": true,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "cy.contains('get').click();\ncy.url().should('include', '/commands/querying');\ncy.get('h1').should('contain', 'Querying');",
+              "err": {},
+              "uuid": "58493403-c3bf-4e7f-9a35-9092d28a299a",
+              "parentUUID": "666f2e2c-0ff4-4798-94f6-f5cf1dd66cc3",
+              "isHook": false,
+              "skipped": false
+            },
+            {
+              "title": "Prueba 4: Interacción con el teclado (Type)",
+              "fullTitle": "MIS PRUEBAS ADICIONALES - INTERACCIÓN AVANZADA Prueba 4: Interacción con el teclado (Type)",
+              "timedOut": null,
+              "duration": 907,
+              "state": "passed",
+              "speed": "fast",
+              "pass": true,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "cy.visit('https://example.cypress.io/commands/actions');\ncy.get('.action-email').type('aprendiz.sena@correo.edu.co').should('have.value', 'aprendiz.sena@correo.edu.co');",
+              "err": {},
+              "uuid": "7bd677a7-9245-481b-8103-19b8f6640d53",
+              "parentUUID": "666f2e2c-0ff4-4798-94f6-f5cf1dd66cc3",
+              "isHook": false,
+              "skipped": false
+            },
+            {
+              "title": "Prueba 5: Verificación de utilidades (Título de página)",
+              "fullTitle": "MIS PRUEBAS ADICIONALES - INTERACCIÓN AVANZADA Prueba 5: Verificación de utilidades (Título de página)",
+              "timedOut": null,
+              "duration": 143,
+              "state": "passed",
+              "speed": "fast",
+              "pass": true,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "cy.title().should('eq', 'Cypress.io: Kitchen Sink');",
+              "err": {},
+              "uuid": "78e01b8a-f738-4d43-8024-cb3fc20154d0",
+              "parentUUID": "666f2e2c-0ff4-4798-94f6-f5cf1dd66cc3",
+              "isHook": false,
+              "skipped": false
+            }
+          ],
+          "suites": [],
+          "passes": [
+            "58493403-c3bf-4e7f-9a35-9092d28a299a",
+            "7bd677a7-9245-481b-8103-19b8f6640d53",
+            "78e01b8a-f738-4d43-8024-cb3fc20154d0"
+          ],
+          "failures": [],
+          "pending": [],
+          "skipped": [],
+          "duration": 1751,
+          "root": false,
+          "rootEmpty": false,
+          "_timeout": 2000
+        }
+      ],
+      "passes": [],
+      "failures": [],
+      "pending": [],
+      "skipped": [],
+      "duration": 0,
+      "root": true,
+      "rootEmpty": true,
+      "_timeout": 2000
+    }
+  ],
+  "meta": {
+    "mocha": {
+      "version": "7.2.0"
+    },
+    "mochawesome": {
+      "options": {
+        "quiet": false,
+        "reportFilename": "mochawesome",
+        "saveHtml": true,
+        "saveJson": true,
+        "consoleReporter": "spec",
+        "useInlineDiffs": false,
+        "code": true
+      },
+      "version": "7.1.4"
+    },
+    "marge": {
+      "options": {
+        "reportDir": "cypress/reports",
+        "overwrite": false,
+        "html": true,
+        "json": true
+      },
+      "version": "6.3.2"
+    }
+  }
+}
